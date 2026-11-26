@@ -1,0 +1,59 @@
+:root {
+  --background: #1b1c1b;
+  --surface: #fffdf8;
+  --text: #1ec429;
+  --muted: #66635d;
+  --border: #d8d2c8;
+  --accent: #b33a2f;
+  --accent-dark: #da4ca1;
+}
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+  color: var(--text);
+  background-color: var(--background);
+}
+button {
+    background-color: var(--accent);
+    color: var(--surface);
+    border: none;
+    padding: 0.5em 1em;
+    cursor: pointer;
+}
+.site-header,
+main,
+footer {
+  width: min(1100px, calc(100% - 2rem));
+  margin: 0 auto;
+}
+.film-card {
+  min-height: 300px;
+  padding: 1.25rem;
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  background-color: var(--muted);
+}
+.film-card button:hover {
+  background-color: var(--accent-dark);
+}
+
+.film-card button:focus-visible {
+  outline: 3px solid var(--text);
+  outline-offset: 3px;
+}
+
+.film-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+@media (max-width: 650px) {
+  .section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
