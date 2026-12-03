@@ -36,6 +36,14 @@ footer {
   border-radius: 0.5rem;
   background-color: var(--muted);
 }
+.film-card--selected {
+  min-height: 300px;
+  padding: 1.25rem;
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  box-shadow: 0 0 0 0.5rem rgb(131, 201, 34, 0.8);
+  background-color: red;
+}
 .film-card button:hover {
   background-color: var(--accent-dark);
 }
